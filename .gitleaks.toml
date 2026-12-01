@@ -1,0 +1,8 @@
+title = "apify-demo-media secret scanning"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Local release tooling"
+paths = ['''(^|/)git-update\.sh(\.debot)?$''']

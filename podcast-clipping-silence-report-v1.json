@@ -1,0 +1,28 @@
+{
+  "durationSeconds": 6.0,
+  "targetLufs": -16.0,
+  "truePeakCeilingDbtp": -1.0,
+  "loudnessTargetMet": true,
+  "before": {
+    "integratedLufs": -4.42,
+    "truePeakDbtp": 2.06,
+    "loudnessRangeLu": 0.0
+  },
+  "after": {
+    "integratedLufs": -16.0,
+    "truePeakDbtp": -9.52,
+    "loudnessRangeLu": 0.1
+  },
+  "possibleClipping": [
+    {
+      "startSeconds": 3.5,
+      "endSeconds": 3.7
+    }
+  ],
+  "silence": [
+    {
+      "startSeconds": 2.0,
+      "endSeconds": 3.5
+    }
+  ]
+}

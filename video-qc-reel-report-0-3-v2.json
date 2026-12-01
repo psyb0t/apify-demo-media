@@ -1,0 +1,31 @@
+{
+  "durationSeconds": 37.267,
+  "hasAudio": true,
+  "sceneThreshold": 0.3,
+  "sceneCutsSeconds": [
+    11.0,
+    12.0
+  ],
+  "blackFrames": [
+    {
+      "startSeconds": 11.0,
+      "endSeconds": 12.0
+    }
+  ],
+  "frozenFrames": [
+    {
+      "startSeconds": 11.0,
+      "endSeconds": 12.0
+    },
+    {
+      "startSeconds": 21.0,
+      "endSeconds": 23.0
+    }
+  ],
+  "silence": [
+    {
+      "startSeconds": 11.0,
+      "endSeconds": 12.0
+    }
+  ]
+}
